@@ -1,2 +1,9 @@
-# poe2-kitreiir-helper-releases
-Public releases of PoE2 KITreiir Helper (installer, portable exe, auto-update feed)
+# PoE2 KITreiir Helper
+
+Оверлей для Path of Exile 2. Показывает, куда идти в текущей зоне, где искать выход и чего ждать от босса. В Атласе ведёт историю карт, времени прохождения и смертей.
+
+**[Скачать для Windows x64](https://github.com/kitreiir/poe2-kitreiir-helper-releases/releases/download/v0.6.0/PoE2-KITreiir-Helper-Setup-0.6.0.exe)**
+
+Запусти установщик. Если Helper не найдёт журнал игры, укажи файл `logs\Client.txt` в папке Path of Exile 2. Для оверлея нужен оконный режим или окно без рамки.
+
+По умолчанию Helper отправляет разработчику отчёты об ошибках, маршрут по зонам, отзывы и снимки экрана. Снимок делается только по нажатию 📷 и может включать чат. Отключить отправку можно в меню ☰ → «Отправка разработчику».
